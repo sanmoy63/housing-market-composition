@@ -1,0 +1,58 @@
+# =============================================================================
+#  DATA IS PRIVATE — nothing in this list is ever committed.
+#  The scripts read these locally; see DATA_AVAILABILITY.md for how to obtain
+#  each source. Only CODE lives in this repository.
+# =============================================================================
+
+# --- Restricted / licensed microdata (NEVER commit) -------------------------
+*.sav            # WoON housing survey (WoON2024_e_1.0.sav)
+*.dta            # Stata datasets (baselineOD.dta, ...)
+*.rds            # NVM transactions, derived R objects (df_nvm25_2026.rds, ...)
+*.rda
+*.RData
+*.sas7bdat
+WoON*/
+Housingdemographics/
+CBSdata/
+Data/
+NVM*/
+
+# --- Large geospatial / OSM inputs ------------------------------------------
+*.gpkg
+*.gpkg-journal
+*.pbf
+*.osm.pbf
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+netherlands*.gpkg
+netherlands*.osm.pbf
+
+# --- Derived intermediates (regenerable, not for publication) ---------------
+baselineOD*.csv
+*.geojson
+
+# --- Tabular data dumps (review before ever force-adding) -------------------
+*.xlsx
+*.xls
+*.csv          # commit specific output tables explicitly with `git add -f` if disclosure-cleared
+
+# --- R / RStudio session cruft ----------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# --- OS / editor ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Outputs (commit only disclosure-checked figures/tables, explicitly) ----
+results/
+Graphs/
+*.log
