@@ -17,6 +17,12 @@ deliberately excluded.
 > [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md) for every source and how to
 > obtain it.
 
+> **Current value of ρ.** The current version of the paper (December 2026) uses
+> an elasticity of substitution between house types of **ρ ≈ 3.2**, estimated
+> with four household groups. The code here is the earlier thesis version with
+> three groups, where the estimate was ρ = 1.11, so it does not reproduce the
+> current results.
+
 ## Repository layout
 
 ```
@@ -36,7 +42,7 @@ estimates the elasticity of substitution across housing types.
 
 | Script | Produces in the thesis |
 |---|---|
-| `R_Code/_beta_rho.R` | **Table `tab:rho`** — substitutability parameter **ρ = 1.11**; expenditure-share equation |
+| `R_Code/_beta_rho.R` | **Table `tab:rho`** — substitutability parameter, thesis estimate ρ = 1.11 (**current paper: ρ ≈ 3.2**, see note above); expenditure-share equation |
 | `R_Code/ces_est.R` | CES parameter estimation (feeds `tab:CESparms`) |
 | `R_Code/_rho.R`, `_alpha.R`, `_alpha_beta.R`, `_beta_rho_income.R`, `_beta_rho_uniform.R` | Supporting α / β / ρ estimates and income / uniform variants |
 | `R_Code/lcl_seg_ols.R`, `lcl_seg_fe.R`, `lc_segm_fe_ols_SM.R` | **Table `tab:segmentownprice`** — segment own-price hedonics (own-segment supply elasticity ≈ −0.14) |
